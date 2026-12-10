@@ -52,15 +52,15 @@ Attendance is calculated from the records you enter. The app is independently de
 
 ## Features
 
-| | |
-|:--|:--|
-| **Overall attendance calculator** | See your total attendance percentage at a glance. |
-| **Daily attendance tracking** | Keep a clear, date-by-date record of your classes. |
-| **Present, Absent and Holiday records** | Log each day the way it happened. |
-| **75% attendance planning** | Monitor your standing against the common 75% requirement. |
-| **Custom attendance goals** | Set your own target when your institution asks for something different. |
-| **Required classes calculator** | Find out how many more classes you need to attend to reach your target. |
-| **PDF attendance report export** | Export your attendance report as a PDF after completing the rewarded-ad process. |
+|                                         |                                                                                  |
+| :-------------------------------------- | :------------------------------------------------------------------------------- |
+| **Overall attendance calculator**       | See your total attendance percentage at a glance.                                |
+| **Daily attendance tracking**           | Keep a clear, date-by-date record of your classes.                               |
+| **Present, Absent and Holiday records** | Log each day the way it happened.                                                |
+| **75% attendance planning**             | Monitor your standing against the common 75% requirement.                        |
+| **Custom attendance goals**             | Set your own target when your institution asks for something different.          |
+| **Required classes calculator**         | Find out how many more classes you need to attend to reach your target.          |
+| **PDF attendance report export**        | Export your attendance report as a PDF. |
 
 <br>
 
@@ -149,7 +149,7 @@ For support, feedback and contact information, please visit the official AfterHy
 
 <div align="center">
 
-<a href="https://after-hype.github.io/index.html#contact"><img src="https://img.shields.io/badge/CONTACT-SUPPORT-08090c?style=for-the-badge&labelColor=08090c&color=1b1f2e" alt="Contact support"></a>
+<a href="https://after-hype.github.io/contact.html"><img src="https://img.shields.io/badge/CONTACT-SUPPORT-08090c?style=for-the-badge&labelColor=08090c&color=1b1f2e" alt="Contact support"></a>
 
 </div>
 
@@ -163,7 +163,7 @@ For support, feedback and contact information, please visit the official AfterHy
 
 **AfterHype**
 
-*Technology should feel human.*
+_Technology should feel human._
 
 <br>
 
